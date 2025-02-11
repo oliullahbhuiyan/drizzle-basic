@@ -4,7 +4,7 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "tsnd --respawn src/server.ts",
+    "dev": "node init && tsnd --respawn src/server.ts",
     "genarate": "npx drizzle-kit generate",
     "migrate": "npx drizzle-kit migrate",
     "db:update": "npx drizzle-kit push",
